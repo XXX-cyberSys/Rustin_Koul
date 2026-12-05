@@ -1,0 +1,147 @@
+/* reset & базовые стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0a0c10;
+    color: #cfd8dc;
+    font-family: 'Segoe UI', 'Roboto', 'Courier New', monospace;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* header */
+.site-header {
+    background: #010101e6;
+    border-bottom: 2px solid #2c5f2d;
+    padding: 1.2rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(6px);
+}
+
+.logo {
+    font-size: 1.8rem;
+    letter-spacing: 4px;
+    font-weight: 300;
+}
+
+.logo span {
+    color: #9e3c2c;
+    font-weight: 700;
+}
+
+.tagline {
+    font-size: 0.8rem;
+    color: #8c9ba8;
+    margin: 6px 0 12px 0;
+}
+
+.main-nav {
+    display: flex;
+    gap: 32px;
+    margin-top: 12px;
+}
+
+.nav-link {
+    color: #bdbdbd;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.2s;
+    padding: 4px 0;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: #e0967a;
+    border-bottom-color: #9e3c2c;
+}
+
+/* hero home */
+.hero-home {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)), url('../img/mounains.jpg');
+    background-size: cover;
+    background-position: center 30%;
+    height: 65vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, transparent, #000000b3);
+}
+
+.hero-content {
+    z-index: 2;
+    max-width: 800px;
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    letter-spacing: 6px;
+    background: linear-gradient(135deg, #f5e7d3, #b87a5a);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.quote-block {
+    background: #0e141bb3;
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-left: 4px solid #b35a3a;
+    margin: 30px 20px;
+    font-style: italic;
+    font-size: 1.2rem;
+}
+
+.hero-stats {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    font-size: 0.9rem;
+}
+
+.feature-grid {
+    display: flex;
+    gap: 30px;
+    margin: 48px 0;
+}
+
+.feature-card {
+    background: #13171f;
+    padding: 28px 20px;
+    text-align: center;
+    border-radius: 8px;
+    transition: 0.3s;
+    border: 1px solid #2f3e46;
+}
+
+.feature-card i {
+    font-size: 2.4rem;
+    color: #bc6c4b;
+    margin-bottom: 16px;
+}
+
+footer {
+    background: #030507;
+    text-align: center;
+    padding: 32px 0;
+    font-size: 0.75rem;
+    border-top: 1px solid #2c2f36;
+}
